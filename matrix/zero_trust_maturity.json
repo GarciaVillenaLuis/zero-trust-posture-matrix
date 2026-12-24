@@ -1,5 +1,5 @@
 {
-  "last_assessment_utc": "2026-12-23T07:30:26.356Z",
+  "last_assessment_utc": "2026-12-24T07:30:21.572Z",
   "framework": "NIST SP 800-207 / CISA ZTMM v2.0",
   "maturity_stage": "ADVANCED_OPTIMAL",
   "pillars": {
@@ -24,6 +24,6 @@
       "status": "OPTIMAL"
     }
   },
-  "composite_zero_trust_index": 95.9,
-  "audit_hash": "SHA256:a5ylq4s+6d9MjBVpkny7YoAIeLU3aduZV/vjD+cqhnY="
+  "composite_zero_trust_index": 96.2,
+  "audit_hash": "SHA256:kc7BMFXF5N77JmWWwlisekl0BXavaNYMDpiSyEHGf/8="
 }
