@@ -212,7 +212,7 @@ Examples:
         """
     )
     parser.add_argument("--matrix", "-m", type=str, help="Path to matrix/zero_trust_maturity.json")
-    parser.add_argument("--input-file", "-i", type=str, help="Path to enterprise assessment survey JSON")
+    parser.add_argument("--input-file", "-i", type=str, help="Path to assessment survey JSON")
     parser.add_argument("--format", choices=["table", "json", "markdown"], default="table", help="Output format")
     parser.add_argument("--output", "-o", type=str, help="Write evaluation output to file")
 
