@@ -21,11 +21,11 @@ python3 zero_trust_eval.py --format markdown
 
 ## How it works
 
-- `zero_trust_eval.py` — scores the assessment JSON, reports per-pillar
+- `zero_trust_eval.py`: scores the assessment JSON, reports per-pillar
   maturity and exports table/JSON/Markdown for governance reporting.
 - `matrix/` holds the maturity model data; `samples/` an example assessment.
 
-## Limitations — read before relying on it
+## Limitations: read before relying on it
 
 - A scored questionnaire, **not continuous verification**: it measures what
   you declare in the assessment, not what your environment enforces today.
@@ -34,7 +34,7 @@ python3 zero_trust_eval.py --format markdown
 
 ## Author
 
-**Luis García Villena** — Security Transformation Analyst at Accenture, focused on
+**Luis García Villena**, Security Transformation Analyst at Accenture, focused on
 cybersecurity GRC and transformation (ISO 27001, NIST CSF 2.0, DORA, IAM,
 third-party risk and cloud security). [LinkedIn](https://www.linkedin.com/in/luis-garcia-villena/)
 
